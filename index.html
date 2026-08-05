@@ -3,68 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cuidados com a Saúde Humana</title>
+<title>Cuidados com a Saúde em Cada Idade</title>
 
-<link rel="stylesheet" href="style.css">
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f9f9;
+}
+
+header{
+    background:#00e7e7;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color:#1205cf;
+}
+
+ul{
+    line-height:1.8;
+}
+
+footer{
+    background:#ce11fd;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
 </head>
 <body>
 
 <header>
-<h1>🩺 Cuidados com a Saúde Humana</h1>
-<p>Pequenos hábitos fazem grande diferença na qualidade de vida.</p>
+    <h1>🩺 Cuidados com a Saúde em Cada Idade</h1>
+    <p>Em cada fase da vida, alguns cuidados são importantes para manter a saúde.</p>
 </header>
 
-<section class="cards">
+<section>
 
 <div class="card">
-<h2>🥗 Alimentação</h2>
-<p>
-Consuma frutas, verduras, legumes e beba bastante água.
-Evite excesso de açúcar, sal e alimentos ultraprocessados.
-</p>
+    <h2>👶 Crianças (0 a 12 anos)</h2>
+    <ul>
+        <li>Ter alimentação saudável.</li>
+        <li>Brincar e praticar atividades físicas.</li>
+        <li>Dormir de 9 a 12 horas por noite.</li>
+        <li>Manter as vacinas em dia.</li>
+        <li>Escovar os dentes diariamente.</li>
+    </ul>
 </div>
 
 <div class="card">
-<h2>🏃 Exercícios</h2>
-<p>
-Pratique atividades físicas pelo menos 150 minutos por semana.
-</p>
+    <h2>🧑 Adolescentes (13 a 17 anos)</h2>
+    <ul>
+        <li>Praticar exercícios regularmente.</li>
+        <li>Evitar cigarro, álcool e outras drogas.</li>
+        <li>Alimentar-se de forma equilibrada.</li>
+        <li>Dormir entre 8 e 10 horas.</li>
+        <li>Cuidar da saúde mental.</li>
+    </ul>
 </div>
 
 <div class="card">
-<h2>😴 Sono</h2>
-<p>
-Durma entre 7 e 9 horas por noite para manter o corpo saudável.
-</p>
+    <h2>👨 Adultos (18 a 59 anos)</h2>
+    <ul>
+        <li>Realizar exames médicos periódicos.</li>
+        <li>Praticar pelo menos 150 minutos de atividade física por semana.</li>
+        <li>Controlar o estresse.</li>
+        <li>Manter alimentação saudável.</li>
+        <li>Dormir de 7 a 9 horas por noite.</li>
+    </ul>
 </div>
 
 <div class="card">
-<h2>💙 Saúde Mental</h2>
-<p>
-Reserve momentos para descansar, conversar e cuidar das emoções.
-</p>
+    <h2>👵 Idosos (60 anos ou mais)</h2>
+    <ul>
+        <li>Fazer acompanhamento médico regularmente.</li>
+        <li>Praticar caminhadas ou exercícios adequados.</li>
+        <li>Manter uma alimentação nutritiva.</li>
+        <li>Tomar bastante água.</li>
+        <li>Participar de atividades sociais e cuidar da saúde mental.</li>
+    </ul>
 </div>
-
-</section>
-
-<section class="imc">
-
-<h2>Calculadora de IMC</h2>
-
-<input type="number" id="peso" placeholder="Peso (kg)">
-<input type="number" id="altura" placeholder="Altura (m)">
-
-<button onclick="calcularIMC()">Calcular</button>
-
-<h3 id="resultado"></h3>
 
 </section>
 
 <footer>
-<p>Projeto desenvolvido em HTML, CSS e JavaScript.</p>
+    <p>🌿 Cuidar da saúde em todas as idades é investir em qualidade de vida.</p>
 </footer>
-
-<script src="script.js"></script>
 
 </body>
 </html>
