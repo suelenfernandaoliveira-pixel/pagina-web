@@ -1,113 +1,544 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cuidados com a Saúde em Cada Idade</title>
+
+<title>Blog de Saúde - Suelen</title>
 
 <style>
-body{
-    margin:0;
-    font-family:Arial, sans-serif;
-    background:#070bff;
+
+* {
+    box-sizing: border-box;
 }
 
-header{
-    background:#00e7e7;
-    color:rgb(0, 0, 0);
-    text-align:center;
-    padding:30px;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f7f5;
+    color: #333;
 }
 
-section{
-    width:90%;
-    max-width:900px;
-    margin:30px auto;
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    background: #168aad;
+    color: white;
+    padding: 30px 20px;
 }
 
-.card{
-    background:rgb(221, 221, 221);
-    margin:20px 0;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+header h1 {
+    margin: 0 0 10px;
 }
 
-.card h2{
-    color:#1205cf;
+header p {
+    margin: 0;
 }
 
-ul{
-    line-height:1.8;
+.autora {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
 }
 
-footer{
-    background:#ce11fd;
-    color:rgb(0, 0, 0);
-    text-align:center;
-    padding:15px;
+
+/* PLACAR */
+
+.placar {
+    margin: 25px auto 0;
+    padding: 15px 25px;
+    background: white;
+    color: #168aad;
+    border-radius: 15px;
+    max-width: 400px;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
+
+#pontos {
+    color: #e63946;
+    font-size: 30px;
+}
+
+
+/* ESTATÍSTICAS */
+
+.estatisticas {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.estatisticas span {
+    margin: 0 8px;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    color: #168aad;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+
+/* REAÇÕES */
+
+.reacoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.reacoes button {
+    border: none;
+    background: #f1f1f1;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+.reacoes button:hover {
+    transform: scale(1.1);
+    background: #e5e5e5;
+}
+
+.reacoes button.clicado {
+    transform: scale(1.25);
+    background: #d9f3ff;
+}
+
+
+/* CALCULADORA */
+
+.imc {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.imc input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.imc button {
+    background: #168aad;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.imc button:hover {
+    background: #116b87;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    background: #168aad;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer strong {
+    font-size: 18px;
+}
+
 </style>
 
 </head>
+
+
 <body>
 
+
 <header>
-    <h1>🩺 Cuidados com a Saúde em Cada Idade</h1>
-    <p>Em cada fase da vida, alguns cuidados são importantes para manter a saúde.</p>
+
+<h1>🩺 Cuidados com a Saúde Humana</h1>
+
+<p>
+Pequenos hábitos fazem grande diferença na qualidade de vida.
+</p>
+
+<div class="autora">
+💙 Blog criado por Suelen
+</div>
+
+
+<!-- PLACAR -->
+
+<div class="placar">
+
+🏆 Pontuação:
+<span id="pontos">0</span>
+
+<div class="estatisticas">
+
+<span>
+❤️ <span id="totalCurtidas">0</span>
+</span>
+
+<span>
+👎 <span id="totalNegativas">0</span>
+</span>
+
+</div>
+
+</div>
+
 </header>
 
-<section>
+
+
+<section class="cards">
+
+
+<!-- ALIMENTAÇÃO -->
 
 <div class="card">
-    <h2>👶 Crianças (0 a 12 anos)</h2>
-    <ul>
-        <li>Ter alimentação saudável.</li>
-        <li>Brincar e praticar atividades físicas.</li>
-        <li>Dormir de 9 a 12 horas por noite.</li>
-        <li>Manter as vacinas em dia.</li>
-        <li>Escovar os dentes diariamente.</li>
-    </ul>
+
+<h2>🥗 Alimentação</h2>
+
+<p>
+Consuma frutas, verduras, legumes e beba bastante água.
+Evite excesso de açúcar, sal e alimentos ultraprocessados.
+</p>
+
+
+<div class="reacoes">
+
+<button onclick="reagir(this, 'curtida')">
+❤️ <span>0</span>
+</button>
+
+
+<button onclick="reagir(this, 'negativa')">
+👎 <span>0</span>
+</button>
+
 </div>
 
-<div class="card">
-    <h2>🧑 Adolescentes (13 a 17 anos)</h2>
-    <ul>
-        <li>Praticar exercícios regularmente.</li>
-        <li>Evitar cigarro, álcool e outras drogas.</li>
-        <li>Alimentar-se de forma equilibrada.</li>
-        <li>Dormir entre 8 e 10 horas.</li>
-        <li>Cuidar da saúde mental.</li>
-    </ul>
 </div>
 
-<div class="card">
-    <h2>👨 Adultos (18 a 59 anos)</h2>
-    <ul>
-        <li>Realizar exames médicos periódicos.</li>
-        <li>Praticar pelo menos 150 minutos de atividade física por semana.</li>
-        <li>Controlar o estresse.</li>
-        <li>Manter alimentação saudável.</li>
-        <li>Dormir de 7 a 9 horas por noite.</li>
-    </ul>
-</div>
+
+
+<!-- EXERCÍCIOS -->
 
 <div class="card">
-    <h2>👵 Idosos (60 anos ou mais)</h2>
-    <ul>
-        <li>Fazer acompanhamento médico regularmente.</li>
-        <li>Praticar caminhadas ou exercícios adequados.</li>
-        <li>Manter uma alimentação nutritiva.</li>
-        <li>Tomar bastante água.</li>
-        <li>Participar de atividades sociais e cuidar da saúde mental.</li>
-    </ul>
+
+<h2>🏃 Exercícios</h2>
+
+<p>
+Pratique atividades físicas pelo menos 150 minutos por semana.
+</p>
+
+
+<div class="reacoes">
+
+<button onclick="reagir(this, 'curtida')">
+❤️ <span>0</span>
+</button>
+
+
+<button onclick="reagir(this, 'negativa')">
+👎 <span>0</span>
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- SONO -->
+
+<div class="card">
+
+<h2>😴 Sono</h2>
+
+<p>
+Durma entre 7 e 9 horas por noite para manter o corpo saudável.
+</p>
+
+
+<div class="reacoes">
+
+<button onclick="reagir(this, 'curtida')">
+❤️ <span>0</span>
+</button>
+
+
+<button onclick="reagir(this, 'negativa')">
+👎 <span>0</span>
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- SAÚDE MENTAL -->
+
+<div class="card">
+
+<h2>💙 Saúde Mental</h2>
+
+<p>
+Reserve momentos para descansar, conversar e cuidar das emoções.
+</p>
+
+
+<div class="reacoes">
+
+<button onclick="reagir(this, 'curtida')">
+❤️ <span>0</span>
+</button>
+
+
+<button onclick="reagir(this, 'negativa')">
+👎 <span>0</span>
+</button>
+
+</div>
+
 </div>
 
 </section>
 
+
+
+<!-- CALCULADORA DE IMC -->
+
+<section class="imc">
+
+<h2>Calculadora de IMC</h2>
+
+
+<input
+type="number"
+id="peso"
+placeholder="Peso (kg)"
+>
+
+
+<input
+type="number"
+id="altura"
+placeholder="Altura (m)"
+>
+
+
+<button onclick="calcularIMC()">
+Calcular
+</button>
+
+
+<h3 id="resultado"></h3>
+
+</section>
+
+
+
 <footer>
-    <p>🌿 Cuidar da saúde em todas as idades é investir em qualidade de vida.</p>
+
+<p>
+<strong>💙 Blog criado por Suelen</strong>
+</p>
+
+<p>
+Cuidados com a Saúde Humana
+</p>
+
 </footer>
 
+
+
+<script>
+
+
+/* =========================
+   SISTEMA DE PONTUAÇÃO
+========================= */
+
+let pontos = 0;
+
+let totalCurtidas = 0;
+
+let totalNegativas = 0;
+
+
+
+function reagir(botao, tipo) {
+
+    const contador = botao.querySelector("span");
+
+    let numero = parseInt(contador.textContent);
+
+    numero++;
+
+    contador.textContent = numero;
+
+
+    /* ❤️ CURTIDA */
+
+    if (tipo === "curtida") {
+
+        pontos++;
+
+        totalCurtidas++;
+
+        document.getElementById("totalCurtidas").textContent =
+            totalCurtidas;
+    }
+
+
+    /* 👎 NEGATIVA */
+
+    if (tipo === "negativa") {
+
+        pontos--;
+
+        totalNegativas++;
+
+        document.getElementById("totalNegativas").textContent =
+            totalNegativas;
+    }
+
+
+    /* ATUALIZA PONTUAÇÃO */
+
+    document.getElementById("pontos").textContent =
+        pontos;
+
+
+    /* EFEITO VISUAL */
+
+    botao.classList.add("clicado");
+
+    setTimeout(function() {
+
+        botao.classList.remove("clicado");
+
+    }, 300);
+
+}
+
+
+
+/* =========================
+   CALCULADORA DE IMC
+========================= */
+
+function calcularIMC() {
+
+    const peso =
+        parseFloat(
+            document.getElementById("peso").value
+        );
+
+    const altura =
+        parseFloat(
+            document.getElementById("altura").value
+        );
+
+    const resultado =
+        document.getElementById("resultado");
+
+
+    if (!peso || !altura || altura <= 0) {
+
+        resultado.textContent =
+            "⚠️ Digite um peso e uma altura válidos.";
+
+        return;
+    }
+
+
+    const imc =
+        peso / (altura * altura);
+
+
+    let classificacao;
+
+
+    if (imc < 18.5) {
+
+        classificacao = "Abaixo do peso";
+
+    }
+
+    else if (imc < 25) {
+
+        classificacao = "Peso normal";
+
+    }
+
+    else if (imc < 30) {
+
+        classificacao = "Sobrepeso";
+
+    }
+
+    else {
+
+        classificacao = "Obesidade";
+
+    }
+
+
+    resultado.textContent =
+        `Seu IMC é ${imc.toFixed(1)} — ${classificacao}`;
+
+}
+
+</script>
+
+
 </body>
+
 </html>
